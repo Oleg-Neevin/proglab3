@@ -27,15 +27,9 @@ public class Main {
 }
 
 class ScenarioRunner {
-    private final ArrayList<ru.oneevin.characters.Character> characters;
-    private final ArrayList<Item> items;
-    private final Random random;
-
-    public ScenarioRunner() {
-        this.characters = new ArrayList<>();
-        this.items = new ArrayList<>();
-        this.random = new Random();
-    }
+    private final ArrayList<ru.oneevin.characters.Character> characters = new ArrayList<>();
+    private final ArrayList<Item> items = new ArrayList<>();
+    private final Random random = new Random();
 
     public void runScenario() throws FlightRequiredException {
         Location window = new Location("окно", true);
